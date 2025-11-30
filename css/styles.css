@@ -1,0 +1,56 @@
+/* css/styles.css */
+/* Small custom tweaks and reduced "glass" effect */
+section {
+  scroll-margin-top: 90px;
+}
+
+:root {
+  --glass-bg: rgba(255,255,255,0.6);
+  --glass-dark: rgba(3,6,10,0.45);
+}
+
+//
+.skill-tile {
+  @apply px-4 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200
+         text-sm font-medium shadow hover:bg-primary/20 dark:hover:bg-primary/20 transition cursor-pointer;
+}
+//
+
+html,body { scroll-behavior: smooth; }
+
+/* Glass style used on some cards */
+.glass-blur {
+  background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.4));
+  backdrop-filter: blur(6px);
+}
+
+/* Focus ring for keyboard users */
+:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(255,182,193,0.12);
+  border-radius: 6px;
+}
+
+/* Tiny animation for reveal */
+@keyframes fadeMoveUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.reveal {
+  animation: fadeMoveUp 500ms ease both;
+}
+
+/* Code syntax highlighting tokens (light and dark) */
+.token-key { color: #7c3aed; }    /* purple */
+.token-type { color: #0ea5a4; }   /* teal */
+.token-fn { color: #0369a1; }     /* deep blue */
+.token-string { color: #b45309; } /* orange */
+.token-comment { color: #64748b; font-style: italic; }
+
+/* terminal styles fine tune */
+#terminal { background: linear-gradient(180deg,#0f1724,#000000); border-radius: 8px; }
+
+/* small responsive tweaks */
+@media (max-width: 640px) {
+  .max-w-6xl { padding-left: 1rem; padding-right: 1rem; }
+}

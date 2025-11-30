@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Komal Bhalshankar — Portfolio</title>
+
+    <meta name="description" content="Portfolio of Komal Bhalshankar — B.Sc. IT student with Core Java, SQL, and backend development skills." />
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind custom config -->
+    <script>
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                primary: "#ffb6c1",
+                surface: {
+                  light: "#f8fafc",
+                  dark: "#0b1220"
+                }
+              },
+              fontFamily: {
+                sans: ["Inter", "ui-sans-serif", "system-ui"],
+                mono: ["Menlo", "Monaco", "Roboto Mono", "ui-monospace"]
+              }
+            }
+          }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="bg-surface-light text-slate-900 dark:bg-surface-dark dark:text-slate-100 transition-colors duration-300">
+
+<!-- Header -->
+<header class="fixed inset-x-0 top-0 z-40 bg-white/60 dark:bg-black/40 backdrop-blur-md border-b border-slate-200/20 dark:border-slate-700/30">
+    <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+        <a href="#hero" class="flex items-center gap-3">
+            <img src="assets/avatar.svg" alt="Avatar" class="w-10 h-10 rounded-full ring-1 ring-primary" />
+            <span class="font-semibold">Komal Bhalshankar</span>
+        </a>
+
+        <nav>
+            <button id="hamburger" class="md:hidden p-2">
+                <svg width="24" height="24" fill="none" class="stroke-slate-800 dark:stroke-slate-100">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/>
+                </svg>
+            </button>
+
+            <ul id="primary-nav" class="hidden md:flex gap-6 items-center text-sm">
+                <li><a class="nav-link" href="#hero">Home</a></li>
+                <li><a class="nav-link" href="#about">About</a></li>
+                <li><a class="nav-link" href="#projects">Projects</a></li>
+                <li><a class="nav-link" href="#dev">Dev</a></li>
+                <li><a class="nav-link" href="#contact">Contact</a></li>
+
+                <li>
+                    <a href="assets/resume.pdf" download class="px-3 py-1 rounded-md ring-1 ring-slate-200 hover:bg-primary/10">
+                        Resume
+                    </a>
+                </li>
+
+                <li>
+                    <button id="theme-toggle" class="p-2 rounded">
+                        <span id="theme-icon">🌙</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="md:hidden hidden bg-white/70 dark:bg-black/70 backdrop-blur-md border-t border-slate-200/20">
+        <ul class="flex flex-col gap-2 p-4">
+            <li><a class="nav-link block" href="#hero">Home</a></li>
+            <li><a class="nav-link block" href="#about">About</a></li>
+            <li><a class="nav-link block" href="#projects">Projects</a></li>
+            <li><a class="nav-link block" href="#dev">Dev</a></li>
+            <li><a class="nav-link block" href="#contact">Contact</a></li>
+            <li><a class="block" href="assets/resume.pdf" download>Download Resume</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- MAIN -->
+<main class="pt-24">
+
+    <!-- HERO -->
+    <section id="hero" class="min-h-[72vh] flex items-center">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <p class="text-sm uppercase tracking-wider text-slate-500 dark:text-slate-300">Hello, I'm</p>
+                <h1 class="mt-2 text-4xl md:text-5xl font-extrabold">Komal Bhalshankar</h1>
+
+                <p class="mt-4 text-lg text-slate-600 dark:text-slate-300">
+                    B.Sc. IT student specializing in Core Java, SQL, backend logic, and building clean, scalable systems.
+                </p>
+
+                <div class="mt-6 flex gap-3">
+                    <a href="#dev" class="px-4 py-2 rounded-md bg-primary text-white shadow">See Dev Demos</a>
+                    <a href="assets/resume.pdf" download class="px-4 py-2 rounded-md bg-primary text-white shadow">Download Resume</a>
+                </div>
+            </div>
+
+            <div class="relative">
+                <img src="assets/img-hero.jpg" class="w-full rounded-2xl shadow-xl ring-1 ring-slate-200 object-cover max-h-96"/>
+                <div class="absolute -bottom-6 left-6 bg-white/70 dark:bg-black/60 p-3 rounded-xl ring-1 ring-slate-200">
+                    <p class="text-xs">Open to Full-Time Roles & Projects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+<!--    <section id="about" class="py-20">-->
+<!--        <div class="max-w-6xl mx-auto px-6">-->
+<!--            <h2 class="text-2xl font-semibold">About</h2>-->
+
+<!--            <p class="mt-4 text-slate-600 dark:text-slate-300 max-w-3xl">-->
+<!--                B.Sc. IT student with strong foundations in Core Java, SQL, Python basics, and backend logic.-->
+<!--                Passionate about building clean code and scalable systems.-->
+<!--            </p>-->
+<!--        </div>-->
+<!--    </section>-->
+
+    <!-- ABOUT (NEW SECTION LIKE REFERENCE) -->
+    <section id="about" class="py-20 reveal">
+        <div class="max-w-6xl mx-auto px-6">
+
+            <h2 class="text-3xl font-bold text-center mb-2">About Me</h2>
+            <p class="text-center text-slate-600 dark:text-slate-300 mb-12">
+                Learn more about my background and expertise
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-10 items-start">
+
+                <!-- LEFT CONTENT -->
+                <div>
+                    <h3 class="text-2xl font-semibold mb-4">Hello! I'm Komal Bhalshankar</h3>
+
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+                        I'm a dedicated and analytical B.Sc. Information Technology student with a strong
+                        foundation in <strong>Core Java, OOP concepts, SQL, and backend logic</strong>.
+                        I enjoy building clean, maintainable code and solving technical problems with a
+                        structured and detail-oriented approach.
+                    </p>
+
+                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+                        My academic and project experience includes <strong>Python automation, database design,
+                        face recognition pipelines</strong>, and backend integrations.
+                        I am passionate about expanding my knowledge in <strong>Java development, Spring Boot,
+                        REST APIs, cloud fundamentals</strong>, and crafting scalable backend systems.
+                    </p>
+
+                    <!-- SKILL BARS -->
+                    <div class="mt-6 space-y-6">
+
+                        <!-- Java & Backend -->
+                        <div>
+                            <div class="flex justify-between text-sm font-medium mb-1">
+                                <span>Core Java & Backend Logic</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full">
+                                <div class="h-2 bg-primary rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Frontend Basics -->
+                        <div>
+                            <div class="flex justify-between text-sm font-medium mb-1">
+                                <span>Frontend Development</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full">
+                                <div class="h-2 bg-primary rounded-full" style="width: 70%"></div>
+                            </div>
+                        </div>
+
+                        <!-- Database -->
+                        <div>
+                            <div class="flex justify-between text-sm font-medium mb-1">
+                                <span>Database Management</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-full">
+                                <div class="h-2 bg-primary rounded-full" style="width: 75%"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- RIGHT FEATURES LIKE REFERENCE IMAGE -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+                    <!-- Clean Code -->
+                    <div class="p-6 rounded-xl bg-white/60 dark:bg-black/40 ring-1 ring-slate-200 dark:ring-slate-700 shadow">
+                        <div class="text-primary text-3xl mb-3">⌨️</div>
+                        <h4 class="font-semibold mb-1">Clean Code</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Writing maintainable, readable, and efficient code with best practices.
+                        </p>
+                    </div>
+
+                    <!-- Responsive Design -->
+                    <div class="p-6 rounded-xl bg-white/60 dark:bg-black/40 ring-1 ring-slate-200 dark:ring-slate-700 shadow">
+                        <div class="text-primary text-3xl mb-3">📱</div>
+                        <h4 class="font-semibold mb-1">Responsive Design</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Creating UI layouts that adapt smoothly across devices.
+                        </p>
+                    </div>
+
+                    <!-- Fast Performance -->
+                    <div class="p-6 rounded-xl bg-white/60 dark:bg-black/40 ring-1 ring-slate-200 dark:ring-slate-700 shadow">
+                        <div class="text-primary text-3xl mb-3">⚡</div>
+                        <h4 class="font-semibold mb-1">Fast Performance</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Optimizing backend logic and workflows for higher efficiency.
+                        </p>
+                    </div>
+
+                    <!-- Database Design -->
+                    <div class="p-6 rounded-xl bg-white/60 dark:bg-black/40 ring-1 ring-slate-200 dark:ring-slate-700 shadow">
+                        <div class="text-primary text-3xl mb-3">🗄️</div>
+                        <h4 class="font-semibold mb-1">Database Design</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Designing and managing structured, optimized database systems.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <div class="w-full border-t border-slate-300 dark:border-slate-700 my-12"></div>
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-20 bg-surface-light/60 dark:bg-surface-dark/60 reveal">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+
+            <h2 class="text-3xl font-bold mb-3">My Skills</h2>
+            <p class="text-slate-600 dark:text-slate-300 mb-10">
+                Technologies and tools I work with
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- FRONTEND -->
+                <div class="p-6 rounded-2xl bg-white/60 dark:bg-black/40 ring-1 ring-slate-200 dark:ring-slate-700 shadow">
+                    <h3 class="font-semibold text-lg flex items-center gap-2 mb-4">
+                        <span class="text-primary text-xl">💻</span> Frontend
+                    </h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button class="skill-tile">HTML5</button>
+                        <button class="skill-tile">CSS3</button>
+                        <button class="skill-tile">JavaScript</button>
+                        <button class="skill-tile">Tailwind</button>
+                    </div>
+                </div>
+
+                <!-- BACKEND -->
+                <div class="p-6 rounded-2xl bg-white/60 dark:bg-black/40 ring-1 ring-slate-200 dark:ring-slate-700 shadow">
+                    <h3 class="font-semibold text-lg flex items-center gap-2 mb-4">
+                        <span class="text-primary text-xl">🛠</span> Backend
+                    </h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button class="skill-tile">Core Java</button>
+                        <button class="skill-tile">OOP</button>
+                        <button class="skill-tile">MySQL</button>
+                        <button class="skill-tile">SQL</button>
+                    </div>
+                </div>
+
+                <!-- TOOLS -->
+                <div class="p-6 rounded-2xl bg-white/60 dark:bg-black/40 ring-1 ring-slate-200 dark:ring-slate-700 shadow">
+                    <h3 class="font-semibold text-lg flex items-center gap-2 mb-4">
+                        <span class="text-primary text-xl">⚙️</span> Tools & Others
+                    </h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <button class="skill-tile">Git</button>
+                        <button class="skill-tile">GitHub</button>
+                        <button class="skill-tile">Command Line</button>
+                        <button class="skill-tile">AWS Basics</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- INTERACTIVE LOG PANEL -->
+            <div class="mt-10 max-w-3xl mx-auto text-left">
+                <h3 class="font-semibold text-lg mb-2">Skill Activity Log</h3>
+                <div id="skill-log" class="bg-black text-green-400 p-4 rounded-lg font-mono text-sm min-h-[130px] overflow-auto">
+                    // Click any skill tile to see interactive logs...
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-20 bg-surface-light/60 dark:bg-surface-dark/60">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-2xl font-semibold">Projects</h2>
+
+            <div class="mt-6 grid md:grid-cols-2 gap-6">
+                <!-- NEW BACKEND PROJECT CARD -->
+                <article class="rounded-2xl overflow-hidden ring-1 ring-slate-200 dark:ring-slate-700 bg-white/60 dark:bg-black/40 shadow-sm">
+                    <img src="assets/img-project-2.jpg" alt="Backend Project"
+                         class="w-full h-44 object-cover" />
+
+                    <div class="p-4">
+                        <h3 class="font-semibold">SmartSplit — Expense Sharing (Backend)</h3>
+                        <p class="text-sm mt-2 text-slate-600 dark:text-slate-300">
+                            A backend-focused project using Core Java,  Spring Boot, Spring Security (JWT), Spring Data JPA, MySQL, Swagger / OpenAPI, CRUD operations,
+                            and database transactions.
+                        </p>
+
+                        <div class="mt-4 flex gap-2">
+                            <a class="text-sm ring-1 px-3 py-1 rounded" href="https://github.com/komalbhalshankar/smart-split" aria-disabled="true">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="rounded-2xl overflow-hidden ring-1 ring-slate-200 dark:ring-slate-700 bg-white/70 dark:bg-black/40">
+                    <img src="assets/img-project-1.jpg" class="w-full h-44 object-cover" />
+                    <div class="p-4">
+                        <h3 class="font-semibold">Academic Project</h3>
+                        <h3 class="font-semibold">Face Recognition Attendance System</h3>
+                        <p class="text-sm mt-2 text-slate-600 dark:text-slate-300">
+                            Python, OpenCV, face_recognition — real-time face detection + attendance logging.
+                        </p>
+                        <div class="mt-4 flex gap-2">
+                            <a class="text-sm ring-1 px-3 py-1 rounded" href="https://drive.google.com/file/d/1ial8_JQ3E9Gz70sLo-Ynd_TPnEarqBxR/view?usp=drive_link" aria-disabled="true">Project Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="rounded-2xl p-4 ring-1 ring-slate-200 dark:ring-slate-700 bg-white/70 dark:bg-black/40">
+                    <img src="assets/img-project-3.jpg" class="w-full h-44 object-cover" />
+                    <div class="p-4">
+                    <h3 class="font-semibold">Professional Development & Virtual Programs</h3>
+                    <h2 class="font-semibold">Goldman Sachs – Operations Analyst Virtual Experience Program (Forage, Jun 2025) </h2>
+                    <p class="text-sm mt-2 text-slate-600 dark:text-slate-300">
+                        Completed a self-paced simulation mirroring the Operations Analyst role, analyzing financial data to identify issues in trade settlements, asset transfers, and applying operational risk and compliance principles.
+                        </p>
+                        <p class="text-sm mt-2 text-slate-600 dark:text-slate-300">
+                        Collaborated across Trading, Compliance, and IT functions to understand and resolve complex operational issues commonly encountered in real corporate workflows.
+                    </p>
+                        <div class="mt-4 flex gap-2">
+                            <a class="text-sm ring-1 px-3 py-1 rounded" href="https://drive.google.com/file/d/1n_YQ8donQUqAyUKOnmNmBT4XnQjOIHsQ/view?usp=drive_link" aria-disabled="true">View Certification</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- DEV DEMO -->
+    <section id="dev" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-2xl font-semibold">Dev Demos — Java & SQL</h2>
+
+            <div class="mt-6 grid md:grid-cols-2 gap-6">
+
+                <!-- CODE CARD -->
+                <div class="p-4 rounded-2xl ring-1 ring-slate-200 dark:ring-slate-700 bg-white/70 dark:bg-black/40">
+                    <div class="flex justify-between">
+                        <h3 class="font-medium">Interactive Code Card</h3>
+                        <div class="flex gap-2">
+                            <button id="prev-snippet" class="px-2 py-1 ring-1 rounded">Prev</button>
+                            <button id="next-snippet" class="px-2 py-1 ring-1 rounded">Next</button>
+                            <button id="copy-code" class="px-2 py-1 ring-1 rounded">Copy</button>
+                        </div>
+                    </div>
+
+                    <div id="code-container" class="mt-4 p-4 bg-slate-50 dark:bg-slate-900 rounded ring-1 ring-slate-200 dark:ring-slate-700 overflow-auto">
+                        <pre id="codeblock" class="whitespace-pre-wrap text-sm font-mono"></pre>
+                    </div>
+                </div>
+
+                <!-- TERMINAL -->
+                <div class="p-4 rounded-2xl ring-1 ring-slate-200 dark:ring-slate-700 bg-white/70 dark:bg-black/40">
+                    <h3 class="font-medium mb-3">Faux Terminal</h3>
+
+                    <div id="terminal" class="bg-black text-white rounded-lg p-3 font-mono text-sm min-h-[160px] overflow-auto"></div>
+
+                    <div class="mt-3 flex gap-2">
+                        <input id="terminal-input" class="flex-1 px-3 py-2 rounded bg-slate-900/80 text-white" placeholder="Type 'help'" />
+                        <button id="terminal-run" class="px-3 py-2 rounded bg-primary text-white">Run</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+<!--    <section id="contact" class="py-20 bg-surface-light/60 dark:bg-surface-dark/60">-->
+<!--        <div class="max-w-xl mx-auto px-6 text-center">-->
+<!--            <h2 class="text-2xl font-semibold">Contact</h2>-->
+
+<!--            <form class="mt-6 grid gap-4">-->
+<!--                <input id="name" class="px-3 py-2 rounded-md ring-1 ring-slate-200" placeholder="Your name" required />-->
+<!--                <input id="email" type="email" class="px-3 py-2 rounded-md ring-1 ring-slate-200" placeholder="Your email" required />-->
+<!--                <textarea id="message" rows="5" class="px-3 py-2 rounded-md ring-1 ring-slate-200" placeholder="Message" required></textarea>-->
+
+<!--                <button id="send-btn" class="px-5 py-2 rounded-md bg-primary text-white">Send Message</button>-->
+<!--                <div id="contact-status" class="text-sm"></div>-->
+<!--            </form>-->
+<!--        </div>-->
+<!--    </section>-->
+
+    <!-- CONTACT SECTION (NEW) -->
+    <section id="contact" class="py-20 reveal bg-surface-light/60 dark:bg-surface-dark/60">
+        <div class="max-w-6xl mx-auto px-6">
+
+            <h2 class="text-3xl font-bold text-center mb-2">Contact Me</h2>
+            <p class="text-center text-slate-600 dark:text-slate-300 mb-12">
+                Get in touch for collaborations or opportunities
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+
+                <!-- LEFT INFO PANEL -->
+                <div class="space-y-8">
+
+                    <!-- LOCATION -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 flex items-center justify-center rounded-full bg-primary/20 text-primary text-xl">
+                            📍
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg">Location</h3>
+                            <p class="text-slate-600 dark:text-slate-300">
+                                Mumbai, Maharashtra, India
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- PHONE -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 flex items-center justify-center rounded-full bg-primary/20 text-primary text-xl">
+                            📞
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg">Phone</h3>
+                            <p class="text-slate-600 dark:text-slate-300">
+                                +91 7738265476
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- EMAIL -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 flex items-center justify-center rounded-full bg-primary/20 text-primary text-xl">
+                            ✉️
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg">Email</h3>
+                            <p class="text-slate-600 dark:text-slate-300">
+                                komalbhalshankar436@gmail.com
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ONLINE PROFILES -->
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 flex items-center justify-center rounded-full bg-primary/20 text-primary text-xl">
+                            🌐
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg">Online Profiles</h3>
+                            <p class="text-sm">
+                                <span class="font-medium">GitHub:</span>
+                                <a href="https://github.com/komalbhalshankar" class="text-primary hover:underline">github.com/komal</a>
+                            </p>
+                            <p class="text-sm">
+                                <span class="font-medium">LinkedIn:</span>
+                                <a href="https://www.linkedin.com/in/komal-bhalshankar-24b650290/" class="text-primary hover:underline">linkedin.com/in/komal</a>
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT FORM PANEL -->
+                <div>
+                    <form id="contact-form" class="space-y-4" onsubmit="return false;">
+
+                        <input id="name" type="text" placeholder="Your full name"
+                               class="w-full px-4 py-3 rounded-md ring-1 ring-slate-300 dark:ring-slate-700 bg-white/80 dark:bg-black/40 focus:ring-2 focus:ring-primary outline-none" />
+
+                        <input id="email" type="email" placeholder="Your email"
+                               class="w-full px-4 py-3 rounded-md ring-1 ring-slate-300 dark:ring-slate-700 bg-white/80 dark:bg-black/40 focus:ring-2 focus:ring-primary outline-none" />
+
+                        <input id="subject" type="text" placeholder="Subject"
+                               class="w-full px-4 py-3 rounded-md ring-1 ring-slate-300 dark:ring-slate-700 bg-white/80 dark:bg-black/40 focus:ring-2 focus:ring-primary outline-none" />
+
+                        <textarea id="message" rows="6" placeholder="Your message"
+                                  class="w-full px-4 py-3 rounded-md ring-1 ring-slate-300 dark:ring-slate-700 bg-white/80 dark:bg-black/40 focus:ring-2 focus:ring-primary outline-none"></textarea>
+
+                        <button id="send-btn"
+                                class="w-full md:w-auto px-6 py-3 rounded-md bg-primary text-white font-semibold hover:bg-primary/90 transition">
+                            Send Message
+                        </button>
+
+                        <p id="contact-status" class="text-sm text-slate-600 dark:text-slate-300"></p>
+
+                    </form>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+</main>
+<!--<footer class="py-8 text-center text-slate-500 text-sm">-->
+<!--    &copy; <span id="year"></span> Komal Bhalshankar — Portfolio-->
+<!--</footer>-->
+<!-- FOOTER SECTION (NEW MODERN DARK FOOTER) -->
+<div class="w-full border-t border-slate-300 dark:border-slate-700 my-12"></div>
+
+<footer class="bg-[#0b1220] text-slate-200 py-14 mt-20">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-12">
+
+        <!-- BIO / INTRO -->
+        <div>
+            <h3 class="font-semibold text-lg mb-2">Komal Bhalshankar</h3>
+            <div class="w-12 h-[2px] bg-primary mb-4"></div>
+
+            <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                Aspiring Java Backend Developer focused on building efficient,
+                clean, scalable systems using Java, SQL & backend logic.
+            </p>
+
+            <!-- SOCIAL ICONS -->
+            <div class="flex gap-3">
+                <a href="https://github.com/komalbhalshankar" class="w-9 h-9 rounded-full bg-slate-700/50 flex items-center justify-center hover:bg-primary/40 transition">
+                    <span class="text-lg">🐙</span>
+                </a>
+                <a href="https://www.linkedin.com/in/komal-bhalshankar-24b650290/" class="w-9 h-9 rounded-full bg-slate-700/50 flex items-center justify-center hover:bg-primary/40 transition">
+                    <span class="text-lg">💼</span>
+                </a>
+<!--                <a href="#" class="w-9 h-9 rounded-full bg-slate-700/50 flex items-center justify-center hover:bg-primary/40 transition">-->
+<!--                    <span class="text-lg">🔗</span>-->
+<!--                </a>-->
+            </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div>
+            <h3 class="font-semibold text-lg mb-2">Quick Links</h3>
+            <div class="w-12 h-[2px] bg-primary mb-4"></div>
+
+            <ul class="space-y-2 text-sm">
+                <li><a href="#hero" class="hover:text-primary transition">Home</a></li>
+                <li><a href="#skills" class="hover:text-primary transition">Skills</a></li>
+                <li><a href="#about" class="hover:text-primary transition">About</a></li>
+                <li><a href="#projects" class="hover:text-primary transition">Projects</a></li>
+                <li><a href="#contact" class="hover:text-primary transition">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- SERVICES -->
+        <div>
+            <h3 class="font-semibold text-lg mb-2">Services</h3>
+            <div class="w-12 h-[2px] bg-primary mb-4"></div>
+
+            <ul class="space-y-2 text-sm">
+                <li class="hover:text-primary transition">Backend Development</li>
+                <li class="hover:text-primary transition">Java Applications</li>
+                <li class="hover:text-primary transition">Database Design</li>
+                <li class="hover:text-primary transition">API Integration</li>
+            </ul>
+        </div>
+
+        <!-- CONTACT INFO -->
+        <div>
+            <h3 class="font-semibold text-lg mb-2">Contact Info</h3>
+            <div class="w-12 h-[2px] bg-primary mb-4"></div>
+
+            <ul class="space-y-3 text-sm">
+                <li class="flex items-center gap-3">
+                    <span class="text-lg">📍</span>
+                    Mumbai, Maharashtra, India
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="text-lg">📞</span>
+                    +91 7738265476
+                </li>
+                <li class="flex items-center gap-3">
+                    <span class="text-lg">✉️</span>
+                    komalbhalshankar436@gmail.com
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT STRIP -->
+    <div class="mt-12 border-t border-slate-700/40 pt-6 text-center text-sm text-slate-400">
+        © <span id="year"></span> Komal Bhalshankar. All Rights Reserved.
+    </div>
+</footer>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
